@@ -1,0 +1,6 @@
+node_modules/
+.env
+.env.*
+api.txt
+*.log
+.DS_Store

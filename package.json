@@ -1,0 +1,27 @@
+{
+  "name": "tavily-pool-mcp",
+  "version": "0.1.0",
+  "description": "A Model Context Protocol server that rotates across multiple Tavily API keys.",
+  "type": "module",
+  "bin": {
+    "tavily-pool-mcp": "./src/index.mjs"
+  },
+  "scripts": {
+    "start": "node ./src/index.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tavily",
+    "search",
+    "api-key-rotation"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.2",
+    "zod": "^3.25.76"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
